@@ -4,10 +4,10 @@ Welcome to the TheSmiths-Widgets wiki!
 
 To maintain a wiki/guideline for our components:  
 
-1. We have a github organisation called The Smiths widgets
+1. We have a github organisation called [TheSmiths-Widgets](https://github.com/TheSmiths-Widgets)
 2. We create a new repository for each widget
-3. We link this widget as a submodule in The Smiths widget repo
-4. We write documentation for the widget in The Smiths widget wiki
+3. We link this widget as a submodule in [TheSmiths-Widget repository](https://github.com/TheSmiths/TheSmiths-Widgets)
+4. We write documentation for the widget in [TheSmiths-Widget wiki](https://github.com/TheSmiths/TheSmiths-Widgets/wiki/)
 
 **Example:** https://github.com/CaffeinaLab/Trimethyl/wiki  
 **Read about it:** http://www.smashingmagazine.com/2015/04/13/an-in-depth-overview-of-living-style-guide-tools/
