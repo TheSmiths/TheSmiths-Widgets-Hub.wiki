@@ -34,6 +34,19 @@ To maintain a wiki/guideline for our components:
 3. We link this widget as a submodule in [TheSmiths-Widgets-Hub repository](https://github.com/TheSmiths/TheSmiths-Widgets-Hub)
 4. We write documentation for the widget in [TheSmiths-Widget-Hub wiki](https://github.com/TheSmiths/TheSmiths-Widgets-Hub/wiki/)
 
+### General guidelines
+- A component should be defined in its own repository
+- A component should contain a folder `doc` and `test`; The content of those folders remains obvious. 
+- A component should contain a `README.md` file that summarize the documentation. The same file will be
+  used in this wiki. 
+
+### Library guidelines
+- A library should contain a root file named accordingly to the repository, without any caps, and
+  with words seperated by a union '-'.
+- A library may require other libraries; They have to be added as submodules and placed inside a
+  `lib` folder.
+
+
 ### Links and resources
 - https://github.com/CaffeinaLab/Trimethyl/wiki  
 - http://www.smashingmagazine.com/2015/04/13/an-in-depth-overview-of-living-style-guide-tools/
